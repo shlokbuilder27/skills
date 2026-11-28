@@ -1,7 +1,8 @@
 # Specialized Agent Skills Vault
 
-> **87 Production-Grade Agent Skills & Slash Commands** engineered for high-velocity software engineering, client delivery, design craft, cognitive protocols, deep research, and executive personas.
+> **100 Production-Grade Agent Skills & Slash Commands** engineered for high-velocity software engineering, game development, client delivery, design craft, cognitive protocols, deep research, and executive personas.
 > Compatible natively across **Antigravity**, **Codex**, and **OpenCode**.
+> All skills are organized under `all_user_skills/<skill_name>/SKILL.md`.
 
 ---
 
